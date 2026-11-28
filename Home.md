@@ -7,4 +7,4 @@ Welcome to the Proyecto-final wiki!
 [PSP_proyecto.pdf](https://github.com/user-attachments/files/35495878/PSP_proyecto.pdf)
 
 
-[Diagramas-PF.pdf](https://github.com/user-attachments/files/35556524/Diagramas-PF.pdf)
+[Diagramas-PF (1).pdf](https://github.com/user-attachments/files/35556604/Diagramas-PF.1.pdf)
